@@ -19,9 +19,8 @@ Welcome to the PicturePreview wiki!
 
 ## Step 3. init and setup data source
 
-`private PicturePreview picturePreview;
+private PicturePreview picturePreview;
 ...
 
 picturePreview = findViewById(R.id.picture_preview);
         picturePreview.setDataSource(Arrays.asList(source));
-`
