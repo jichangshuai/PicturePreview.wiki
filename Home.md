@@ -14,7 +14,7 @@ Welcome to the PicturePreview wiki!
 ## Step 2. Add the dependency
 
 `dependencies {
-	        implementation 'com.github.jichangshuai:PicturePreview:0.9.6-beta.1'
+	        implementation 'com.github.jichangshuai:PicturePreview:1.0.0'
 	}`
 
 ## Step 3. init and setup data source
