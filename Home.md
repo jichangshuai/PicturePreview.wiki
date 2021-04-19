@@ -19,6 +19,7 @@ Welcome to the PicturePreview wiki!
 
 ## Step 3. init and setup data source
 
+`private static String[] source = new String[]{};`
 `private PicturePreview picturePreview;`
 `...`
 `picturePreview = findViewById(R.id.picture_preview);`
